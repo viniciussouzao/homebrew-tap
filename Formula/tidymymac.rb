@@ -4,11 +4,11 @@ class Tidymymac < Formula
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/viniciussouzao/tidymymac/releases/download/v1.4.1/tidymymac-v1.4.1-darwin-arm64.tar.gz"
-    sha256 "a65197890a4e7862163617bcb9f92a2cf93ff0cb3e9ddbed750882836fe06787"
+    url "https://github.com/viniciussouzao/tidymymac/releases/download/v1.4.2/tidymymac-v1.4.2-darwin-arm64.tar.gz"
+    sha256 "6abbcea4e4c4e57267bd2b4693c91b11e1398c437efc1b1a630432962d881e23"
   else
-    url "https://github.com/viniciussouzao/tidymymac/releases/download/v1.4.1/tidymymac-v1.4.1-darwin-amd64.tar.gz"
-    sha256 "36280a4c8d5d8ff94b72a3da1ca4dd480cbc97d3c5191ab115b8b4d053287e3e"
+    url "https://github.com/viniciussouzao/tidymymac/releases/download/v1.4.2/tidymymac-v1.4.2-darwin-amd64.tar.gz"
+    sha256 "ded3ba7151aef36b059e3bcab0f18b63920f8a1bfb57fc191f1ce0e9fe8a746c"
   end
 
   def install
